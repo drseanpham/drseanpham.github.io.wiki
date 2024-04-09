@@ -1,30 +1,39 @@
 <html>
 
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+``********``
 </head>
 
 <body lang=EN-AU link=blue vlink=purple style='word-wrap:break-word'>
 
 <div class=WordSection1>
 
-<p class=Normal1 align=center style='text-align:center;line-height:120%'><b><span
-style='font-size:22.0pt;line-height:120%;font-family:"Cambria",serif'>Son
-Truong (Sean) Pham</span></b></p>
-<p class=Normal1 align=center style='text-align:center;line-height:120%'><span
-style='font-size:10.0pt;line-height:120%'>B.Tech. (Hons), M.D., Ph.D., Dip.
-Child Health</span></p>
-<p class=Normal1 align=center style='text-align:center;line-height:120%'><span
-style='font-size:10.0pt;line-height:120%'>EMD candidate, FRACGP / FARGP 
-(Proceduralist) trainee</span></p>
-<p class=Normal1 align=center style='text-align:center;line-height:120%'><span
-style='font-size:10.0pt;line-height:120%'>Email (W):
-sontruong.pham@health.nsw.gov.au | </span></p>
-<p class=Normal1 align=center style='text-align:center;line-height:120%'><span
-style='font-size:10.0pt;line-height:120%'>Email (P): truongson.pham@gmail.com |
-Mobile: +61 450500763</span></p>
+<p class=Normal1 style='line-height:120%'><b><span style='font-size:22.0pt;
+line-height:120%;font-family:"Cambria",serif'>Son Truong (Sean) Pham</span></b></p>
+
+<p class=Normal1 style='line-height:120%'><span style='font-size:10.0pt;
+line-height:120%'>B.Tech. Hons, M.D., Ph.D., </span></p>
+
+<p class=Normal1 style='line-height:120%'><span style='font-size:10.0pt;
+line-height:120%'>SCHP Dip, Dip EM (ACEM), FPAA Cert</span></p>
+
+<p class=Normal1 style='line-height:120%'><span style='font-size:10.0pt;
+line-height:120%'>FRACGP / FARGP Registrar at Nuvo Health</span></p>
+
+<p class=Normal1 style='line-height:120%'><span style='font-size:10.0pt;
+line-height:120%'>ED Registrar at NSW Health and Skin Cancer Doctor in Sydney</span></p>
+
 <p class=Normal1 style='line-height:120%'><span style='font-size:10.0pt;
 line-height:120%'>&nbsp;</span></p>
-<p class=Normal1 align=center style='text-align:center;line-height:120%'><b><i>Curriculum
-Vitae</i></b></p>
+
+<p class=Normal1 style='line-height:120%'><b><i><span style='font-size:18.0pt;
+line-height:120%'>Curriculum Vitae</span></i></b></p>
+
+<p class=Normal1 style='line-height:120%'><b><i><span style='font-size:18.0pt;
+line-height:120%'>&nbsp;</span></i></b></p>
+
 <table class=a border=1 cellspacing=0 cellpadding=0 width=659 style='border-collapse:
  collapse;border:none'>
  <tr>
