@@ -1,4 +1,3 @@
-Welcome to the drseanpham.github.io wiki!
 <html>
 
 </head>
@@ -10,29 +9,22 @@ Welcome to the drseanpham.github.io wiki!
 <p class=Normal1 align=center style='text-align:center;line-height:120%'><b><span
 style='font-size:22.0pt;line-height:120%;font-family:"Cambria",serif'>Son
 Truong (Sean) Pham</span></b></p>
-
 <p class=Normal1 align=center style='text-align:center;line-height:120%'><span
 style='font-size:10.0pt;line-height:120%'>B.Tech. (Hons), M.D., Ph.D., Dip.
 Child Health</span></p>
-
 <p class=Normal1 align=center style='text-align:center;line-height:120%'><span
 style='font-size:10.0pt;line-height:120%'>EMD candidate, FRACGP / FARGP 
 (Proceduralist) trainee</span></p>
-
 <p class=Normal1 align=center style='text-align:center;line-height:120%'><span
 style='font-size:10.0pt;line-height:120%'>Email (W):
 sontruong.pham@health.nsw.gov.au | </span></p>
-
 <p class=Normal1 align=center style='text-align:center;line-height:120%'><span
 style='font-size:10.0pt;line-height:120%'>Email (P): truongson.pham@gmail.com |
 Mobile: +61 450500763</span></p>
-
 <p class=Normal1 style='line-height:120%'><span style='font-size:10.0pt;
 line-height:120%'>&nbsp;</span></p>
-
 <p class=Normal1 align=center style='text-align:center;line-height:120%'><b><i>Curriculum
 Vitae</i></b></p>
-
 <table class=a border=1 cellspacing=0 cellpadding=0 width=659 style='border-collapse:
  collapse;border:none'>
  <tr>
